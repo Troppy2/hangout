@@ -1,0 +1,37 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangout Planner</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <!--Home page to say yes or no-->
+    <div class="home-hangout-button">
+        <h1>Do you want to Hang out?</h1>
+        <button class="btn-yes">Yes</button>
+        <button class="btn-no">No</button>
+    </div>
+
+    <!--Calendar container to hang out -->
+    <div class="calendar-container-modal">
+        <h2>Choose a date for your hangout:</h2>
+        <input type="date" id="hangout-date">
+        <button class="btn-confirm">Confirm</button>
+    </div>
+
+    <!--Hangout memo container-->
+    <div class="hangout-memo">
+        <h2>Write down what we should do:</h2>
+        <textarea id="hangout-memo" rows="4" cols="50" placeholder="Write your here..."></textarea>
+        <button class="btn-save">submit</button>
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>

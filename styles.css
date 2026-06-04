@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: pink;
+    font-family: Arial, sans-serif;
+    padding: 24px;
+}
+
+h1 {
+    color: black;
+    text-align: center;
+    margin: 0 0 8px 0;
+    font-size: 1.8rem;
+}
+
+.home-hangout-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 480px;
+}
+
+.btn-no,
+.btn-yes,
+.btn-save,
+.btn-confirm {
+    display: inline-block;
+    background-color: rgb(234, 163, 175);
+    color: #000;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 16px;
+    cursor: pointer;
+    min-width: 100px;
+}
+
+.btn-no:hover,
+.btn-yes:hover,
+.btn-save:hover,
+.btn-confirm:hover {
+    background-color: rgb(236, 168, 179);
+    box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+    transition: background-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s;
+}
+
+.calendar-container-modal,
+.hangout-memo,
+.summary {
+    width: 100%;
+    max-width: 480px;
+    background: #fff;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    display: none;
+    text-align: center;
+}
+
+.hangout-memo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    resize: vertical;
+}
+
+.summary {
+    display: block;
+    cursor: pointer;
+}
+
+@media (min-width: 640px) {
+    .home-hangout-button {
+        gap: 16px;
+    }
+}
