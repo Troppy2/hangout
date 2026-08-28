@@ -203,7 +203,7 @@
             }, 1600);
         } catch (e) {
             console.warn('Copy failed', e);
-            showToast('Could not copy — try again');
+            showToast('Could not copy, try again');
         }
     }
 
@@ -232,7 +232,7 @@
     // --- Build summary on final panel --------------------------------------
     function renderSummary() {
         if (els.summaryDate) els.summaryDate.textContent = formatDate(state.date);
-        if (els.summaryMemo) els.summaryMemo.textContent = state.memo || '—';
+        if (els.summaryMemo) els.summaryMemo.textContent = state.memo || '-';
         if (els.confirmationDate) {
             els.confirmationDate.textContent = `See you on ${formatDate(state.date)}.`;
         }
@@ -326,7 +326,7 @@
                 if (els.memo) {
                     // Append if textarea has content, else replace
                     const cur = els.memo.value.trim();
-                    els.memo.value = cur ? `${cur} — ${text}` : text;
+                    els.memo.value = cur ? `${cur}, ${text}` : text;
                     els.memo.focus();
                     // Move caret to end
                     els.memo.setSelectionRange(els.memo.value.length, els.memo.value.length);
